@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: project-v3
+
+spec:
+  replicas: 3
+
+  selector:
+    matchLabels:
+      app: project-v3
+
+  template:
+    metadata:
+      labels:
+        app: project-v3
+
+    spec:
+      containers:
+      - name: project-v3
+        image: nishanth0431/project-v3:v1
